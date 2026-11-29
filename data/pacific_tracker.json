@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "countries": {
     "Papua New Guinea": {
       "last_event": "US details K211 million of active defence builds in PNG",
@@ -16,11 +16,11 @@
       "event_count": 20
     },
     "Solomon Islands": {
-      "last_event": "Solomons pledges no foreign base and no militarised infrastructure",
-      "last_event_date": "2026-11-28",
-      "last_activity_type": "security agreement",
-      "url": "https://www.abc.net.au/pacific/programs/pacificreview/pacific-review/107414784",
-      "event_count": 23
+      "last_event": "Conroy says Solomons treaty marks major shift in Honiara's security partnership",
+      "last_event_date": "2026-11-29",
+      "last_activity_type": "other",
+      "url": "https://www.postcourier.com.pg/australia-solomon-islands-treaty-strengthens-canberras-position-in-pacific-says-conroy/",
+      "event_count": 24
     },
     "Vanuatu": {
       "last_event": "Coalition rejects $500 million Vanuatu pact over net zero clause",
@@ -72,11 +72,11 @@
       "event_count": 24
     },
     "Marshall Islands": {
-      "last_event": "Pacific states back Marshall Islands nuclear justice push",
-      "last_event_date": "2026-11-02",
+      "last_event": "Japan and Marshall Islands agree to deepen maritime security cooperation",
+      "last_event_date": "2026-11-29",
       "last_activity_type": "recognition switch",
-      "url": "https://islandsbusiness.com/news-break/pacific-backs-marshall-islands-nuclear-justice-push/",
-      "event_count": 1
+      "url": "https://www.postcourier.com.pg/japan-and-marshall-islands-strengthen-maritime-security-and-development-partnership/",
+      "event_count": 2
     },
     "Micronesia (FSM)": {
       "last_event": "Micronesian experts urge people-first approach to US-China rivalry",
@@ -122,6 +122,22 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-11-29",
+      "country": "Marshall Islands",
+      "activity": "recognition switch",
+      "headline": "Japan and Marshall Islands agree to deepen maritime security cooperation",
+      "url": "https://www.postcourier.com.pg/japan-and-marshall-islands-strengthen-maritime-security-and-development-partnership/",
+      "section": "overnight_items"
+    },
+    {
+      "date": "2026-11-29",
+      "country": "Solomon Islands",
+      "activity": "other",
+      "headline": "Conroy says Solomons treaty marks major shift in Honiara's security partnership",
+      "url": "https://www.postcourier.com.pg/australia-solomon-islands-treaty-strengthens-canberras-position-in-pacific-says-conroy/",
+      "section": "top_stories"
+    },
     {
       "date": "2026-11-28",
       "country": "Solomon Islands",
@@ -1065,22 +1081,6 @@
       "headline": "Taiwan Returns to PIF Stage Despite Chinese Pressure as Cross-Strait Diplomatic Rivalry Resurfaces in Pacific",
       "url": "http://www.koreapost.com/news/articleViewAmp.html?idxno=49384",
       "section": "primary_documents"
-    },
-    {
-      "date": "2026-08-28",
-      "country": "Tuvalu",
-      "activity": "senior visit",
-      "headline": "Forum struggles with missile dilemma",
-      "url": "https://islandsbusiness.com/news-break/forum-struggles-with-missile-dilemma/",
-      "section": "top_stories"
-    },
-    {
-      "date": "2026-08-28",
-      "country": "Palau",
-      "activity": "security agreement",
-      "headline": "New Zealand says its ties with its Realm countries remain strong and stable",
-      "url": "https://www.rnz.co.nz/news/pacific/1164525/new-zealand-says-its-ties-with-its-realm-countries-remain-strong-and-stable",
-      "section": "top_stories"
     }
   ]
 }

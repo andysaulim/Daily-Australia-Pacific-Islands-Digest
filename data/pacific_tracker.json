@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "countries": {
     "Papua New Guinea": {
-      "last_event": "US details K211 million of active defence builds in PNG",
-      "last_event_date": "2026-11-28",
+      "last_event": "Court orders 37 Chinese nationals ambushed in East Sepik to travel to Port Moresby",
+      "last_event_date": "2026-11-30",
       "last_activity_type": "port / infrastructure",
-      "url": "https://www.postcourier.com.pg/u-s-details-k211-27m-in-active-defense-builds-ahead-of-k2-25b-fuel-storage-project/",
-      "event_count": 21
+      "url": "https://www.postcourier.com.pg/chinese-workers-ordered-to-travel/",
+      "event_count": 24
     },
     "Fiji": {
       "last_event": "Fiji rules out sending soldiers to the Taiwan Strait",
@@ -16,11 +16,11 @@
       "event_count": 20
     },
     "Solomon Islands": {
-      "last_event": "Conroy says Solomons treaty marks major shift in Honiara's security partnership",
-      "last_event_date": "2026-11-29",
-      "last_activity_type": "other",
-      "url": "https://www.postcourier.com.pg/australia-solomon-islands-treaty-strengthens-canberras-position-in-pacific-says-conroy/",
-      "event_count": 24
+      "last_event": "Honiara told Chinese embassy last month that security pact would lapse",
+      "last_event_date": "2026-11-30",
+      "last_activity_type": "security agreement",
+      "url": "https://www.rnz.co.nz/news/pacific/2896802/end-of-solomon-islands-china-security-pact-a-holy-grail-for-australia",
+      "event_count": 25
     },
     "Vanuatu": {
       "last_event": "Coalition rejects $500 million Vanuatu pact over net zero clause",
@@ -122,6 +122,38 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-11-30",
+      "country": "Papua New Guinea",
+      "activity": "port / infrastructure",
+      "headline": "Court orders 37 Chinese nationals ambushed in East Sepik to travel to Port Moresby",
+      "url": "https://www.postcourier.com.pg/chinese-workers-ordered-to-travel/",
+      "section": "also_today"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "Papua New Guinea",
+      "activity": "port / infrastructure",
+      "headline": "Chinese embassy briefs Port Moresby on post-APEC cooperation agenda",
+      "url": "https://www.thenational.com.pg/png-china-chart-cooperation/",
+      "section": "china_in_the_pacific"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "Papua New Guinea",
+      "activity": "other",
+      "headline": "Marape says PNG traded Taiwan ties for Chinese support on Bougainville",
+      "url": "https://asia.nikkei.com/politics/international-relations/papua-new-guinea-traded-taiwan-for-china-s-support-on-bougainville-marape",
+      "section": "china_in_the_pacific"
+    },
+    {
+      "date": "2026-11-30",
+      "country": "Solomon Islands",
+      "activity": "security agreement",
+      "headline": "Honiara told Chinese embassy last month that security pact would lapse",
+      "url": "https://www.rnz.co.nz/news/pacific/2896802/end-of-solomon-islands-china-security-pact-a-holy-grail-for-australia",
+      "section": "top_stories"
+    },
     {
       "date": "2026-11-29",
       "country": "Marshall Islands",
@@ -1049,38 +1081,6 @@
       "headline": "CGTN: Forum 'must not become a loophole for Taiwan separatism'",
       "url": "https://news.cgtn.com/news/2026-08-30/Pacific-Islands-Forum-must-not-become-a-loophole-for-Taiwan-separatism-1Q0bGAtRUfm/p.html",
       "section": "china_in_the_pacific"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "Beijing's Taiwan fury linked to Pacific leaders chaos",
-      "url": "https://www.theaustralian.com.au/nation/beijings-taiwan-fury-linked-to-pacific-leaders-chaos/news-story/022d839e3ed5fd6a0ba1780dea975059",
-      "section": "china_in_the_pacific"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Papua New Guinea",
-      "activity": "security agreement",
-      "headline": "Albanese's Pacific diplomacy meets 'geopolitical turmoil' in Palau",
-      "url": "https://www.smh.com.au/politics/federal/narco-subs-and-ballistic-missiles-pm-s-pacific-trip-a-swirl-of-geopolitical-turmoil-20260831-p60sxe.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
-      "section": "top_stories"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "US, Taiwan accuse China of coercive travel warning against Palau",
-      "url": "https://www.rnz.co.nz/news/pacific/1198494/us-and-taiwan-say-china-used-travel-advisory-to-undermine-palau",
-      "section": "top_stories"
-    },
-    {
-      "date": "2026-08-28",
-      "country": "Solomon Islands",
-      "activity": "other",
-      "headline": "Taiwan Returns to PIF Stage Despite Chinese Pressure as Cross-Strait Diplomatic Rivalry Resurfaces in Pacific",
-      "url": "http://www.koreapost.com/news/articleViewAmp.html?idxno=49384",
-      "section": "primary_documents"
     }
   ]
 }

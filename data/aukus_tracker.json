@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-30",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,18 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-11-30",
+      "headline": "Wong transcript: interview with Rory McClaren, ABC Adelaide",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSnU2a3VMRWRPQUxrdjNuSTd1WXNoNUhtUWlFNUZmV0ZWNkdwMFFFWDQzcEVhRmNMS1JyS25GeERSYkhRczM2VVppejh4SHZJV2NFbFZBWkFNQUdKUWhZZWtnRkFwd1JGMjhaRDVYMl93VmQ4X001S0ZpUEpQejcyZF8wbGFVS1Q2OTVpdFRCVE43Q2ItZnZMUHA5Skphc0R2UkQxcA?oc=5",
+      "section": "primary_documents"
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Wong announces South Australian company's role in AUKUS industrial base",
+      "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/south-australian-company-strengthen-aukus-industrial-base",
+      "section": "aukus_watch"
+    },
     {
       "date": "2026-11-28",
       "headline": "Lowy: AUKUS risks repeating the mistake made of two sidelined 1930s officers",
@@ -456,18 +468,6 @@
       "headline": "Hunter-class frigate bill reaches $27 billion for first three ships",
       "url": "https://www.abc.net.au/news/2026-09-14/federal-politics-australia-billions-spent-on-three-warships/107132330",
       "section": "overnight_items"
-    },
-    {
-      "date": "2026-09-14",
-      "headline": "Britain delays final order for AUKUS submarine fleet until 2028",
-      "url": "https://www.theaustralian.com.au/world/uk-delays-final-order-for-new-aukus-nuclear-submarine-fleet-until-2028/news-story/f60509abcc1e58e5297847657dfdb82e",
-      "section": "top_stories"
-    },
-    {
-      "date": "2026-09-13",
-      "headline": "Australian Naval Institute convenes experts on AUKUS progress",
-      "url": "https://navalinstitute.com.au/experts-look-at-aukus-progress/",
-      "section": "aukus_watch"
     }
   ]
 }

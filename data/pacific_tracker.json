@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "countries": {
     "Papua New Guinea": {
-      "last_event": "Court orders 37 Chinese nationals ambushed in East Sepik to travel to Port Moresby",
-      "last_event_date": "2026-11-30",
-      "last_activity_type": "port / infrastructure",
-      "url": "https://www.postcourier.com.pg/chinese-workers-ordered-to-travel/",
-      "event_count": 24
+      "last_event": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
+      "last_event_date": "2026-12-01",
+      "last_activity_type": "senior visit",
+      "url": "https://www.rnz.co.nz/news/pacific/2926260/marape-says-learning-mandarin-offers-papua-new-guineans-an-added-advantage",
+      "event_count": 25
     },
     "Fiji": {
       "last_event": "Fiji rules out sending soldiers to the Taiwan Strait",
@@ -16,18 +16,18 @@
       "event_count": 20
     },
     "Solomon Islands": {
-      "last_event": "Honiara told Chinese embassy last month that security pact would lapse",
-      "last_event_date": "2026-11-30",
-      "last_activity_type": "security agreement",
-      "url": "https://www.rnz.co.nz/news/pacific/2896802/end-of-solomon-islands-china-security-pact-a-holy-grail-for-australia",
-      "event_count": 25
+      "last_event": "Solomon Islands PM says China ties will not be cut after Australia treaty",
+      "last_event_date": "2026-12-01",
+      "last_activity_type": "other",
+      "url": "https://www.abc.net.au/pacific/programs/wantok/sols-china-relations/107447194",
+      "event_count": 26
     },
     "Vanuatu": {
-      "last_event": "Coalition rejects $500 million Vanuatu pact over net zero clause",
-      "last_event_date": "2026-11-24",
+      "last_event": "China opens government scholarships to Vanuatu students",
+      "last_event_date": "2026-12-01",
       "last_activity_type": "other",
-      "url": "https://www.abc.net.au/news/2026-11-24/opposition-turns-against-vanuatu-nakamal-agreement/107420028",
-      "event_count": 9
+      "url": "https://www.dailypost.vu/news/china-government-scholarship-opens-for-vanuatu-students/article_e51b7d4d-d58b-5aeb-9220-0b1ce2904c0f.html",
+      "event_count": 10
     },
     "Samoa": {
       "last_event": "Chinese-owned retail expansion squeezes Samoan village shops",
@@ -122,6 +122,30 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-01",
+      "country": "Vanuatu",
+      "activity": "other",
+      "headline": "China opens government scholarships to Vanuatu students",
+      "url": "https://www.dailypost.vu/news/china-government-scholarship-opens-for-vanuatu-students/article_e51b7d4d-d58b-5aeb-9220-0b1ce2904c0f.html",
+      "section": "china_in_the_pacific"
+    },
+    {
+      "date": "2026-12-01",
+      "country": "Papua New Guinea",
+      "activity": "senior visit",
+      "headline": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
+      "url": "https://www.rnz.co.nz/news/pacific/2926260/marape-says-learning-mandarin-offers-papua-new-guineans-an-added-advantage",
+      "section": "china_in_the_pacific"
+    },
+    {
+      "date": "2026-12-01",
+      "country": "Solomon Islands",
+      "activity": "other",
+      "headline": "Solomon Islands PM says China ties will not be cut after Australia treaty",
+      "url": "https://www.abc.net.au/pacific/programs/wantok/sols-china-relations/107447194",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-11-30",
       "country": "Papua New Guinea",
@@ -1057,30 +1081,6 @@
       "headline": "Postcard from PIF: Pacific leaders gather as China looms",
       "url": "https://www.aspistrategist.org.au/postcard-from-pif-pacific-leaders-gather-as-china-looms/",
       "section": "also_today"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Papua New Guinea",
-      "activity": "other",
-      "headline": "US ties biotech, food safety reform to PNG agri-export growth",
-      "url": "https://www.postcourier.com.pg/us-points-to-biotech-harmonised-food-safety-rules-to-boost-png-agri-exports-at-apec-summit/",
-      "section": "pacific_wire"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Kiribati",
-      "activity": "other",
-      "headline": "NZ officials call Kiribati absence a boycott tied to Beijing",
-      "url": "https://www.thepost.co.nz/nz-news/361071265/nz-officials-say-pro-china-kiribati-boycotting-pacific-summit-organisers-blame-travel-difficulties",
-      "section": "china_in_the_pacific"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "CGTN: Forum 'must not become a loophole for Taiwan separatism'",
-      "url": "https://news.cgtn.com/news/2026-08-30/Pacific-Islands-Forum-must-not-become-a-loophole-for-Taiwan-separatism-1Q0bGAtRUfm/p.html",
-      "section": "china_in_the_pacific"
     }
   ]
 }

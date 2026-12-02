@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
@@ -16,11 +16,11 @@
       "event_count": 20
     },
     "Solomon Islands": {
-      "last_event": "Solomon Islands PM says China ties will not be cut after Australia treaty",
-      "last_event_date": "2026-12-01",
+      "last_event": "Solomon Islands to launch free education policy after Australia treaty",
+      "last_event_date": "2026-12-02",
       "last_activity_type": "other",
-      "url": "https://www.abc.net.au/pacific/programs/wantok/sols-china-relations/107447194",
-      "event_count": 26
+      "url": "https://www.rnz.co.nz/news/pacific/2947088/solomon-islands-government-to-unveil-free-education-plan-after-australia-treaty",
+      "event_count": 27
     },
     "Vanuatu": {
       "last_event": "China opens government scholarships to Vanuatu students",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-02",
+      "country": "Solomon Islands",
+      "activity": "other",
+      "headline": "Solomon Islands to launch free education policy after Australia treaty",
+      "url": "https://www.rnz.co.nz/news/pacific/2947088/solomon-islands-government-to-unveil-free-education-plan-after-australia-treaty",
+      "section": "top_stories"
+    },
     {
       "date": "2026-12-01",
       "country": "Vanuatu",
@@ -1072,14 +1080,6 @@
       "activity": "senior visit",
       "headline": "Climate, missiles and fuel costs crowd the Koror agenda",
       "url": "https://www.theguardian.com/australia-news/commentisfree/2026/aug/31/pacific-islands-forum-palau-summit-climate-change-greatest-threat",
-      "section": "also_today"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "Postcard from PIF: Pacific leaders gather as China looms",
-      "url": "https://www.aspistrategist.org.au/postcard-from-pif-pacific-leaders-gather-as-china-looms/",
       "section": "also_today"
     }
   ]

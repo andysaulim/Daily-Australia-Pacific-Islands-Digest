@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
@@ -16,11 +16,11 @@
       "event_count": 20
     },
     "Solomon Islands": {
-      "last_event": "Solomon Islands to launch free education policy after Australia treaty",
-      "last_event_date": "2026-12-02",
-      "last_activity_type": "other",
-      "url": "https://www.rnz.co.nz/news/pacific/2947088/solomon-islands-government-to-unveil-free-education-plan-after-australia-treaty",
-      "event_count": 27
+      "last_event": "Solomon Islands PM says China ties 'unchanged' despite Australia treaty",
+      "last_event_date": "2026-12-03",
+      "last_activity_type": "security agreement",
+      "url": "https://islandsbusiness.com/news-break/wale-reaffirms-solomon-islands-china-ties/",
+      "event_count": 28
     },
     "Vanuatu": {
       "last_event": "China opens government scholarships to Vanuatu students",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-03",
+      "country": "Solomon Islands",
+      "activity": "security agreement",
+      "headline": "Solomon Islands PM says China ties 'unchanged' despite Australia treaty",
+      "url": "https://islandsbusiness.com/news-break/wale-reaffirms-solomon-islands-china-ties/",
+      "section": "top_stories"
+    },
     {
       "date": "2026-12-02",
       "country": "Solomon Islands",
@@ -1073,14 +1081,6 @@
       "headline": "US and Taiwan accuse China of weaponising travel advisory against Palau",
       "url": "https://www.rnz.co.nz/news/pacific/1198494/us-and-taiwan-say-china-used-travel-advisory-to-undermine-palau",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "senior visit",
-      "headline": "Climate, missiles and fuel costs crowd the Koror agenda",
-      "url": "https://www.theguardian.com/australia-news/commentisfree/2026/aug/31/pacific-islands-forum-palau-summit-climate-change-greatest-threat",
-      "section": "also_today"
     }
   ]
 }

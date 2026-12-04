@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
@@ -9,11 +9,11 @@
       "event_count": 25
     },
     "Fiji": {
-      "last_event": "Fiji rules out sending soldiers to the Taiwan Strait",
-      "last_event_date": "2026-11-08",
-      "last_activity_type": "recognition switch",
-      "url": "https://fijisun.com.fj/news/nation/no-fijian-soldiers-going-to-taiwan-strait-tikoduadua",
-      "event_count": 20
+      "last_event": "China donates 2,000 cartons of bottled water to drought-hit Fiji island",
+      "last_event_date": "2026-12-04",
+      "last_activity_type": "other",
+      "url": "https://fijisun.com.fj/news/nation/china-donates-2000-cartons-of-bottled-water",
+      "event_count": 21
     },
     "Solomon Islands": {
       "last_event": "Solomon Islands PM says China ties 'unchanged' despite Australia treaty",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-04",
+      "country": "Fiji",
+      "activity": "other",
+      "headline": "China donates 2,000 cartons of bottled water to drought-hit Fiji island",
+      "url": "https://fijisun.com.fj/news/nation/china-donates-2000-cartons-of-bottled-water",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-12-03",
       "country": "Solomon Islands",
@@ -1073,14 +1081,6 @@
       "headline": "Global Times: Forum should not become a stage for geopolitical rivalry",
       "url": "https://www.globaltimes.cn/page/202608/1369472.shtml",
       "section": "china_in_the_pacific"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "US and Taiwan accuse China of weaponising travel advisory against Palau",
-      "url": "https://www.rnz.co.nz/news/pacific/1198494/us-and-taiwan-say-china-used-travel-advisory-to-undermine-palau",
-      "section": "top_stories"
     }
   ]
 }

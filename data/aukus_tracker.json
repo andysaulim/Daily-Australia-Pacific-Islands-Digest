@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,12 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-05",
+      "headline": "PNG research institute analyses 2027 national budget interventions",
+      "url": "https://www.postcourier.com.pg/paper-highlights-key-policy-interventions-in-the-2027-national-budget-and-welfare-implications/",
+      "section": "also_today"
+    },
     {
       "date": "2026-12-04",
       "headline": "AUKUS submarine delivery schedule under renewed strain",
@@ -462,12 +468,6 @@
       "headline": "UK rejects China's 'false' AUKUS claims at the IAEA",
       "url": "https://www.theaustralian.com.au/nation/uk-blasts-chinas-false-aukus-claims-at-iaea-as-nuclear-submarine-row-escalates/news-story/85e82befc56059aabe3c50c4d9fd4347",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-09-15",
-      "headline": "CSIS marks AUKUS at five: real progress, hard challenges ahead",
-      "url": "https://www.csis.org/analysis/aukus-turns-five-real-progress-hard-challenges-ahead",
-      "section": "aukus_watch"
     }
   ]
 }

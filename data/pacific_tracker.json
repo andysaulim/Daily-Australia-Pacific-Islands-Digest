@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-06",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
@@ -9,11 +9,11 @@
       "event_count": 25
     },
     "Fiji": {
-      "last_event": "China donates 2,000 cartons of bottled water to drought-hit Fiji island",
-      "last_event_date": "2026-12-04",
+      "last_event": "Fiji turns to China to replace an ageing fire service fleet",
+      "last_event_date": "2026-12-06",
       "last_activity_type": "other",
-      "url": "https://fijisun.com.fj/news/nation/china-donates-2000-cartons-of-bottled-water",
-      "event_count": 21
+      "url": "https://www.fijivillage.com/news/more-than-35-of-nfa-vehicles-over-30-years-old-govt-seeks-help-from-china-e7921a/",
+      "event_count": 23
     },
     "Solomon Islands": {
       "last_event": "Solomon Islands PM says China ties 'unchanged' despite Australia treaty",
@@ -122,6 +122,22 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-06",
+      "country": "Fiji",
+      "activity": "other",
+      "headline": "Fiji turns to China to replace an ageing fire service fleet",
+      "url": "https://www.fijivillage.com/news/more-than-35-of-nfa-vehicles-over-30-years-old-govt-seeks-help-from-china-e7921a/",
+      "section": "china_in_the_pacific"
+    },
+    {
+      "date": "2026-12-06",
+      "country": "Fiji",
+      "activity": "other",
+      "headline": "China hands Fiji a military facility as Australia defence pact takes effect",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377012/china-hands-over-military-facility-fiji-after-australia-defence-pact-takes-effect",
+      "section": "top_stories"
+    },
     {
       "date": "2026-12-04",
       "country": "Fiji",
@@ -1065,22 +1081,6 @@
       "headline": "Albanese pushes back against China over Taiwan warning at Pacific Islands Forum",
       "url": "https://www.smh.com.au/politics/federal/there-will-be-consequences-china-issues-warning-over-taiwan-s-pacific-role-20260831-p60t7a.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "Albanese warned he risks a 'bust-up' at Pacific Forum meeting",
-      "url": "https://www.abc.net.au/news/2026-08-31/pacific-islands-forum-leaders-meeting-politically-charged/107095316",
-      "section": "overnight_items"
-    },
-    {
-      "date": "2026-08-31",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "Global Times: Forum should not become a stage for geopolitical rivalry",
-      "url": "https://www.globaltimes.cn/page/202608/1369472.shtml",
-      "section": "china_in_the_pacific"
     }
   ]
 }

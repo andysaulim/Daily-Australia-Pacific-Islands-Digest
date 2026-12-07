@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "countries": {
     "Papua New Guinea": {
-      "last_event": "Marape says learning Mandarin gives PNG workers 'an added advantage'",
-      "last_event_date": "2026-12-01",
-      "last_activity_type": "senior visit",
-      "url": "https://www.rnz.co.nz/news/pacific/2926260/marape-says-learning-mandarin-offers-papua-new-guineans-an-added-advantage",
-      "event_count": 25
+      "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
+      "last_event_date": "2026-12-07",
+      "last_activity_type": "other",
+      "url": "https://www.abc.net.au/listen/programs/global-roaming/has-china-quietly-accepted-north-korea-s-nukes-/107265978",
+      "event_count": 26
     },
     "Fiji": {
       "last_event": "Fiji turns to China to replace an ageing fire service fleet",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-07",
+      "country": "Papua New Guinea",
+      "activity": "other",
+      "headline": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
+      "url": "https://www.abc.net.au/listen/programs/global-roaming/has-china-quietly-accepted-north-korea-s-nukes-/107265978",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-12-06",
       "country": "Fiji",
@@ -1072,14 +1080,6 @@
       "activity": "senior visit",
       "headline": "Five Pacific leaders skip PIF as China-Taiwan rift dominates Palau summit",
       "url": "https://www.rnz.co.nz/news/political/1215738/christopher-luxon-denies-pacific-islands-forum-s-clout-weakened-by-five-leaders-absence",
-      "section": "top_stories"
-    },
-    {
-      "date": "2026-09-01",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "Albanese pushes back against China over Taiwan warning at Pacific Islands Forum",
-      "url": "https://www.smh.com.au/politics/federal/there-will-be-consequences-china-issues-warning-over-taiwan-s-pacific-role-20260831-p60t7a.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
       "section": "top_stories"
     }
   ]

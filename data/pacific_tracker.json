@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
@@ -58,11 +58,11 @@
       "event_count": 5
     },
     "Nauru": {
-      "last_event": "Nauru's parliament is left without an opposition",
-      "last_event_date": "2026-11-12",
+      "last_event": "Nauru court rulings put Chinese asylum seekers at risk of return",
+      "last_event_date": "2026-12-08",
       "last_activity_type": "other",
-      "url": "https://www.rnz.co.nz/news/pacific/2556147/no-opposition-left-in-naoero-after-all-mps-join-government",
-      "event_count": 3
+      "url": "https://islandsbusiness.com/news-break/nauru-court-rulings-put-chinese-asylum-seekers-at-risk-of-return/",
+      "event_count": 4
     },
     "Palau": {
       "last_event": "Israel joins Pacific Islands Forum as development partner",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-08",
+      "country": "Nauru",
+      "activity": "other",
+      "headline": "Nauru court rulings put Chinese asylum seekers at risk of return",
+      "url": "https://islandsbusiness.com/news-break/nauru-court-rulings-put-chinese-asylum-seekers-at-risk-of-return/",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-12-07",
       "country": "Papua New Guinea",
@@ -1073,14 +1081,6 @@
       "headline": "ASPI: China backs down from threat after Pacific leaders react",
       "url": "https://www.aspistrategist.org.au/postcard-from-pif-china-backs-down-from-threat-after-pacific-leaders-react/",
       "section": "also_today"
-    },
-    {
-      "date": "2026-09-02",
-      "country": "Fiji",
-      "activity": "senior visit",
-      "headline": "Five Pacific leaders skip PIF as China-Taiwan rift dominates Palau summit",
-      "url": "https://www.rnz.co.nz/news/political/1215738/christopher-luxon-denies-pacific-islands-forum-s-clout-weakened-by-five-leaders-absence",
-      "section": "top_stories"
     }
   ]
 }

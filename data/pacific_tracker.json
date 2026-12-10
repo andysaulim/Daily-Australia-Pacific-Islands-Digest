@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
@@ -93,11 +93,11 @@
       "event_count": 3
     },
     "Niue": {
-      "last_event": null,
-      "last_event_date": null,
-      "last_activity_type": null,
-      "url": null,
-      "event_count": 0
+      "last_event": "Niue urges Japan to back Pacific climate, disaster and ocean priorities",
+      "last_event_date": "2026-12-10",
+      "last_activity_type": "other",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-10-december-2026/",
+      "event_count": 1
     },
     "New Caledonia": {
       "last_event": "ASPI Fault Lines tracks Taiwan drones, Timor deals and New Caledonia diplomacy",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-10",
+      "country": "Niue",
+      "activity": "other",
+      "headline": "Niue urges Japan to back Pacific climate, disaster and ocean priorities",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-10-december-2026/",
+      "section": "pacific_wire"
+    },
     {
       "date": "2026-12-08",
       "country": "Nauru",
@@ -1073,14 +1081,6 @@
       "headline": "Australia and Palau press PIF for condemnation of China's missile test, Kiribati and Nauru resist",
       "url": "https://www.smh.com.au/politics/federal/no-respect-albanese-blasts-china-missile-testing-rejects-us-comparison-20260903-p60u3c.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-09-02",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "ASPI: China backs down from threat after Pacific leaders react",
-      "url": "https://www.aspistrategist.org.au/postcard-from-pif-china-backs-down-from-threat-after-pacific-leaders-react/",
-      "section": "also_today"
     }
   ]
 }

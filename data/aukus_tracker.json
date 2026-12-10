@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-10",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,12 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-10",
+      "headline": "Retirements on three House committees thin Canberra's AUKUS support base",
+      "url": "https://www.lowyinstitute.org/the-interpreter/australia-will-need-new-aukus-champions-in-a-reshuffled-us-congress",
+      "section": "aukus_watch"
+    },
     {
       "date": "2026-12-08",
       "headline": "Albanese says Australia will set its own AI rules",
@@ -461,12 +467,6 @@
       "date": "2026-09-17",
       "headline": "USSC charts a narrowing age gap on AUKUS submarines",
       "url": "https://www.ussc.edu.au/the-age-gap-on-aukus-subs-is-narrowing",
-      "section": "aukus_watch"
-    },
-    {
-      "date": "2026-09-16",
-      "headline": "Pillar 2's record resists assessment for want of a metric",
-      "url": "https://thediplomat.com/2026/09/what-has-aukus-pillar-ii-achieved-over-5-years/",
       "section": "aukus_watch"
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
@@ -51,11 +51,11 @@
       "event_count": 8
     },
     "Tuvalu": {
-      "last_event": "NZ papers say Tuvalu has 'limited' power to halt its fossil fuel investments",
-      "last_event_date": "2026-10-28",
-      "last_activity_type": "recognition switch",
-      "url": "https://www.france24.com/en/live-news/20261028-tuvalu-has-limited-power-to-halt-its-fossil-fuel-investments-nz-govt-papers-seen-by-afp",
-      "event_count": 5
+      "last_event": "Taiwan locks in decade-long funding for Tuvalu's submarine cable",
+      "last_event_date": "2026-12-11",
+      "last_activity_type": "port / infrastructure",
+      "url": "https://islandsbusiness.com/news-break/taiwan-commits-1-48-million-annually-to-sustain-tuvalus-submarine-cable/",
+      "event_count": 6
     },
     "Nauru": {
       "last_event": "Nauru court rulings put Chinese asylum seekers at risk of return",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-11",
+      "country": "Tuvalu",
+      "activity": "port / infrastructure",
+      "headline": "Taiwan locks in decade-long funding for Tuvalu's submarine cable",
+      "url": "https://islandsbusiness.com/news-break/taiwan-commits-1-48-million-annually-to-sustain-tuvalus-submarine-cable/",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-12-10",
       "country": "Niue",
@@ -1073,14 +1081,6 @@
       "headline": "Beijing accuses PIF host Palau of 'hype' over missile test criticism",
       "url": "https://www.reuters.com/world/china/chair-pacific-leaders-meeting-urges-united-front-china-missile-test-2026-09-03/",
       "section": "china_in_the_pacific"
-    },
-    {
-      "date": "2026-09-03",
-      "country": "Kiribati",
-      "activity": "senior visit",
-      "headline": "Australia and Palau press PIF for condemnation of China's missile test, Kiribati and Nauru resist",
-      "url": "https://www.smh.com.au/politics/federal/no-respect-albanese-blasts-china-missile-testing-rejects-us-comparison-20260903-p60u3c.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
-      "section": "top_stories"
     }
   ]
 }

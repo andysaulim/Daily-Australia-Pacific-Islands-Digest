@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
@@ -9,11 +9,11 @@
       "event_count": 26
     },
     "Fiji": {
-      "last_event": "Fiji turns to China to replace an ageing fire service fleet",
-      "last_event_date": "2026-12-06",
+      "last_event": "China Cultural Centre runs culinary workshop in Fiji to mark UNESCO heritage listing",
+      "last_event_date": "2026-12-12",
       "last_activity_type": "other",
-      "url": "https://www.fijivillage.com/news/more-than-35-of-nfa-vehicles-over-30-years-old-govt-seeks-help-from-china-e7921a/",
-      "event_count": 23
+      "url": "https://www.fbcnews.com.fj/news/fiji-explores-culinary-heritage-opportunities/",
+      "event_count": 24
     },
     "Solomon Islands": {
       "last_event": "Solomon Islands PM says China ties 'unchanged' despite Australia treaty",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-12",
+      "country": "Fiji",
+      "activity": "other",
+      "headline": "China Cultural Centre runs culinary workshop in Fiji to mark UNESCO heritage listing",
+      "url": "https://www.fbcnews.com.fj/news/fiji-explores-culinary-heritage-opportunities/",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-12-11",
       "country": "Tuvalu",
@@ -1073,14 +1081,6 @@
       "headline": "Rabuka denies China influenced decision to skip PIF summit",
       "url": "https://fijisun.com.fj/news/nation/pm-rabuka-defends-forum-absence",
       "section": "pacific_wire"
-    },
-    {
-      "date": "2026-09-03",
-      "country": "Kiribati",
-      "activity": "other",
-      "headline": "Beijing accuses PIF host Palau of 'hype' over missile test criticism",
-      "url": "https://www.reuters.com/world/china/chair-pacific-leaders-meeting-urges-united-front-china-missile-test-2026-09-03/",
-      "section": "china_in_the_pacific"
     }
   ]
 }

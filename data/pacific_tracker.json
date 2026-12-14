@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
@@ -16,11 +16,11 @@
       "event_count": 24
     },
     "Solomon Islands": {
-      "last_event": "Solomon Islands PM says China ties 'unchanged' despite Australia treaty",
-      "last_event_date": "2026-12-03",
-      "last_activity_type": "security agreement",
-      "url": "https://islandsbusiness.com/news-break/wale-reaffirms-solomon-islands-china-ties/",
-      "event_count": 28
+      "last_event": "Solomon Islands selected to develop five-year US compact",
+      "last_event_date": "2026-12-14",
+      "last_activity_type": "fisheries / maritime",
+      "url": "https://www.rnz.co.nz/news/pacific/3208103/solomon-islands-welcomes-selection-for-developing-us-support-deal",
+      "event_count": 29
     },
     "Vanuatu": {
       "last_event": "China opens government scholarships to Vanuatu students",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-14",
+      "country": "Solomon Islands",
+      "activity": "fisheries / maritime",
+      "headline": "Solomon Islands selected to develop five-year US compact",
+      "url": "https://www.rnz.co.nz/news/pacific/3208103/solomon-islands-welcomes-selection-for-developing-us-support-deal",
+      "section": "top_stories"
+    },
     {
       "date": "2026-12-13",
       "country": "Tonga",
@@ -1072,14 +1080,6 @@
       "activity": "senior visit",
       "headline": "Taiwan's foreign minister thanks Palau for rare PIF appearance",
       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/09/02/2003863542",
-      "section": "primary_documents"
-    },
-    {
-      "date": "2026-09-03",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "State Department ties $150 million Pacific package to Taiwan-partnered Palau projects",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/09/03/2003863594",
       "section": "primary_documents"
     }
   ]

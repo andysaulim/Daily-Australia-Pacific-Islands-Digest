@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "countries": {
     "Papua New Guinea": {
-      "last_event": "Global Roaming flags China-US rivalry over Cook Islands critical minerals",
-      "last_event_date": "2026-12-07",
+      "last_event": "Devpolicy's December aid roundup: COP31 finance impasse, new Pacific treaties, PNG's pivot",
+      "last_event_date": "2026-12-15",
       "last_activity_type": "other",
-      "url": "https://www.abc.net.au/listen/programs/global-roaming/has-china-quietly-accepted-north-korea-s-nukes-/107265978",
-      "event_count": 26
+      "url": "https://devpolicy.org/december-2026-aid-news/",
+      "event_count": 27
     },
     "Fiji": {
       "last_event": "China Cultural Centre runs culinary workshop in Fiji to mark UNESCO heritage listing",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-15",
+      "country": "Papua New Guinea",
+      "activity": "other",
+      "headline": "Devpolicy's December aid roundup: COP31 finance impasse, new Pacific treaties, PNG's pivot",
+      "url": "https://devpolicy.org/december-2026-aid-news/",
+      "section": "also_today"
+    },
     {
       "date": "2026-12-14",
       "country": "Solomon Islands",
@@ -1073,14 +1081,6 @@
       "headline": "Pacific summit backs concerns over China missile test despite Nauru dissent",
       "url": "https://www.reuters.com/world/china/pacific-summit-backs-concerns-over-china-missile-test-despite-nauru-dissent-2026-09-04/",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-09-03",
-      "country": "Palau",
-      "activity": "senior visit",
-      "headline": "Taiwan's foreign minister thanks Palau for rare PIF appearance",
-      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/09/02/2003863542",
-      "section": "primary_documents"
     }
   ]
 }

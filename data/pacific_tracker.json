@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Devpolicy's December aid roundup: COP31 finance impasse, new Pacific treaties, PNG's pivot",
@@ -114,14 +114,22 @@
       "event_count": 0
     },
     "Timor-Leste": {
-      "last_event": "Russian and Chinese firms eye Timor-Leste's Greater Sunrise after Woodside exit",
-      "last_event_date": "2026-11-23",
-      "last_activity_type": "other",
-      "url": "https://www.abc.net.au/news/2026-11-23/greater-sunrise-timor-leste-russia-china-oil-gas/107383394",
-      "event_count": 3
+      "last_event": "Wong announces visit to Timor-Leste",
+      "last_event_date": "2026-12-16",
+      "last_activity_type": "senior visit",
+      "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/visit-timor-leste-0",
+      "event_count": 4
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-16",
+      "country": "Timor-Leste",
+      "activity": "senior visit",
+      "headline": "Wong announces visit to Timor-Leste",
+      "url": "https://www.foreignminister.gov.au/minister/penny-wong/media-release/visit-timor-leste-0",
+      "section": "primary_documents"
+    },
     {
       "date": "2026-12-15",
       "country": "Papua New Guinea",
@@ -1073,14 +1081,6 @@
       "headline": "Pacific nations seek to turn geopolitics into climate funding",
       "url": "https://www.washingtonpost.com/world/2026/09/03/palau-pacific-islands-forum-climate-change-un/3bd115c6-a754-11f1-9e38-f705d048bd5a_story.html",
       "section": "pacific_wire"
-    },
-    {
-      "date": "2026-09-04",
-      "country": "Kiribati",
-      "activity": "other",
-      "headline": "Pacific summit backs concerns over China missile test despite Nauru dissent",
-      "url": "https://www.reuters.com/world/china/pacific-summit-backs-concerns-over-china-missile-test-despite-nauru-dissent-2026-09-04/",
-      "section": "top_stories"
     }
   ]
 }

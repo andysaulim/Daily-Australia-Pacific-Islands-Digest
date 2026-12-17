@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,12 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-17",
+      "headline": "ASPI: accounting adjustments cannot disguise Pillar 1's uncosted risks",
+      "url": "https://www.aspistrategist.org.au/accounting-adjustments-cannot-disguise-aukus-pillar-ones-uncosted-risks/",
+      "section": "aukus_watch"
+    },
     {
       "date": "2026-12-16",
       "headline": "New AUKUS agency chief inherits troubled office and vast budget",
@@ -461,12 +467,6 @@
       "date": "2026-09-22",
       "headline": "US torpedo test-fired from UK sea drone for first time under AUKUS",
       "url": "https://www.abc.net.au/news/2026-09-22/aukus-us-uk-torpedo-test-fire-unmanned-submarine/107179898",
-      "section": "aukus_watch"
-    },
-    {
-      "date": "2026-09-19",
-      "headline": "Commentary: AUKUS 'isn't a mistake, it's a strategic necessity'",
-      "url": "https://www.theaustralian.com.au/commentary/aukus-isnt-a-mistake-its-a-strategic-necessity/news-story/96c05011a42eb491536295e260b8c244",
       "section": "aukus_watch"
     }
   ]

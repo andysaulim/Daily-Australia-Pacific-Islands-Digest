@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-20",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,12 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-20",
+      "headline": "Sheridan: failures on AUKUS, drones, and missiles leave Australia exposed",
+      "url": "https://www.theaustralian.com.au/commentary/if-the-us-leaves-us-we-are-absolutely-defenceless/news-story/64098f0b37225465e00a4ef03f8ba4ba",
+      "section": "aukus_watch"
+    },
     {
       "date": "2026-12-17",
       "headline": "ASPI: accounting adjustments cannot disguise Pillar 1's uncosted risks",
@@ -461,12 +467,6 @@
       "date": "2026-09-23",
       "headline": "ADM podcast examines AUKUS pressure points and DroneShield",
       "url": "https://www.australiandefence.com.au/podcasts/adm-podcast-182-aukus-pressure-points-and-droneshield-developments",
-      "section": "aukus_watch"
-    },
-    {
-      "date": "2026-09-22",
-      "headline": "US torpedo test-fired from UK sea drone for first time under AUKUS",
-      "url": "https://www.abc.net.au/news/2026-09-22/aukus-us-uk-torpedo-test-fire-unmanned-submarine/107179898",
       "section": "aukus_watch"
     }
   ]

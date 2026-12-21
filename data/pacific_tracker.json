@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-21",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Devpolicy's December aid roundup: COP31 finance impasse, new Pacific treaties, PNG's pivot",
@@ -65,11 +65,11 @@
       "event_count": 4
     },
     "Palau": {
-      "last_event": "Israel joins Pacific Islands Forum as development partner",
-      "last_event_date": "2026-10-21",
-      "last_activity_type": "other",
-      "url": "https://www.rnz.co.nz/news/pacific/2048545/israel-joins-pacific-islands-forum-as-partner",
-      "event_count": 24
+      "last_event": "Japan and Palau pledge closer ties ahead of PALM11",
+      "last_event_date": "2026-12-21",
+      "last_activity_type": "recognition switch",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-21-december-2026/",
+      "event_count": 25
     },
     "Marshall Islands": {
       "last_event": "Japan and Marshall Islands agree to deepen maritime security cooperation",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-21",
+      "country": "Palau",
+      "activity": "recognition switch",
+      "headline": "Japan and Palau pledge closer ties ahead of PALM11",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-two-21-december-2026/",
+      "section": "pacific_wire"
+    },
     {
       "date": "2026-12-17",
       "country": "Kiribati",
@@ -1073,14 +1081,6 @@
       "headline": "Pacific Islands Forum closes with joint statement on China's missile test, Nauru alone dissents",
       "url": "https://www.samoaobserver.ws/category/samoa/121898",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-09-04",
-      "country": "Palau",
-      "activity": "other",
-      "headline": "Smaller Pacific states warn against confusing friendship with dependence",
-      "url": "https://www.abc.net.au/listen/programs/the-radio-national-hour/pacific-nations-clamour-to-be-heard-at-the-pif/107118212",
-      "section": "overnight_items"
     }
   ]
 }

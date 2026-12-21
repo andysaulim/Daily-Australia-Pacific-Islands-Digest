@@ -10,20 +10,20 @@ same day. The brief therefore closes a completed Australian business day rather
 than catching one mid-morning.
 
 <!-- STATS:START -->
-**Last run:** 2026-12-20 &middot; 2,006 words &middot; sent
+**Last run:** 2026-12-21 &middot; 2,073 words &middot; sent
 
 | Metric | Last 10 issues |
 | --- | --- |
-| Average length | 1,905 words |
-| Pacific Wire items per issue | 8.3 |
+| Average length | 1,920 words |
+| Pacific Wire items per issue | 8.4 |
 | New Zealand items per issue | 1.8 |
 | Issues where Pacific fell back to the stand-in | 0 of 10 |
 | Issues where New Zealand fell back to the stand-in | 0 of 10 |
 | Validation retries | 6 |
-| Articles in the archive | 40,154 |
-| Issues published | 113 |
+| Articles in the archive | 40,510 |
+| Issues published | 114 |
 
-_Updated 2026-12-20 11:21 AM ET._
+_Updated 2026-12-21 06:19 AM ET._
 <!-- STATS:END -->
 
 ## What it covers

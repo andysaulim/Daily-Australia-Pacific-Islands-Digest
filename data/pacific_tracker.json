@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "countries": {
     "Papua New Guinea": {
       "last_event": "Devpolicy's December aid roundup: COP31 finance impasse, new Pacific treaties, PNG's pivot",
@@ -16,11 +16,11 @@
       "event_count": 24
     },
     "Solomon Islands": {
-      "last_event": "Solomon Islands selected to develop five-year US compact",
-      "last_event_date": "2026-12-14",
-      "last_activity_type": "fisheries / maritime",
-      "url": "https://www.rnz.co.nz/news/pacific/3208103/solomon-islands-welcomes-selection-for-developing-us-support-deal",
-      "event_count": 29
+      "last_event": "China remains Solomon Islands' largest trading partner as Beijing hands over road machinery",
+      "last_event_date": "2026-12-23",
+      "last_activity_type": "other",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "event_count": 30
     },
     "Vanuatu": {
       "last_event": "China opens government scholarships to Vanuatu students",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-23",
+      "country": "Solomon Islands",
+      "activity": "other",
+      "headline": "China remains Solomon Islands' largest trading partner as Beijing hands over road machinery",
+      "url": "https://islandsbusiness.com/pacnews/pacnews-three-23-december-2026/",
+      "section": "china_in_the_pacific"
+    },
     {
       "date": "2026-12-21",
       "country": "Palau",
@@ -1073,14 +1081,6 @@
       "headline": "Taiwan's foreign minister attacks China's 'wolf warrior' diplomacy at PIF",
       "url": "https://www.taipeitimes.com/News/front/archives/2026/09/05/2003863714",
       "section": "china_in_the_pacific"
-    },
-    {
-      "date": "2026-09-05",
-      "country": "Nauru",
-      "activity": "other",
-      "headline": "Pacific Islands Forum closes with joint statement on China's missile test, Nauru alone dissents",
-      "url": "https://www.samoaobserver.ws/category/samoa/121898",
-      "section": "top_stories"
     }
   ]
 }

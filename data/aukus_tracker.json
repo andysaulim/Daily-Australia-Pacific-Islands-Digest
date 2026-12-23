@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,12 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-23",
+      "headline": "Incoming US sea power chair says AUKUS submarine targets will be met",
+      "url": "https://www.smh.com.au/world/north-america/us-will-easily-fulfil-aukus-obligations-top-democrat-insists-despite-warnings-20261223-p61ofh.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+      "section": "top_stories"
+    },
     {
       "date": "2026-12-22",
       "headline": "US watchdog finds no 'detailed plan' for Australia's $3b AUKUS payment",
@@ -461,12 +467,6 @@
       "date": "2026-10-02",
       "headline": "CSIS publishes transcript of its AUKUS at five assessment",
       "url": "https://www.csis.org/analysis/aukus-five-progress-challenges-and-way-forward-transcript",
-      "section": "aukus_watch"
-    },
-    {
-      "date": "2026-09-30",
-      "headline": "Commentary floats Korean KSS-III as AUKUS submarine hedge",
-      "url": "https://thediplomat.com/2026/09/south-korean-submarines-could-save-australia-from-the-aukus-shambles/",
       "section": "aukus_watch"
     }
   ]

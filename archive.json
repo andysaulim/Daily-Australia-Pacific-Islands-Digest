@@ -1056,5 +1056,14 @@
     "nz_count": 2,
     "word_count": 2177,
     "url": "digest_2026-12-23.html"
+  },
+  {
+    "date": "2026-12-24",
+    "headline_re": "US panel recommends 30% tariff on Australian lamb · US Senate recognises Pacific Islands Forum · US Coast Guard, Solomon Islands hold first joint patrol · NZ coalition talks delayed past Christmas · Fiji locks in Feb 3 election with 6,000 police",
+    "top_stories_count": 4,
+    "pacific_count": 6,
+    "nz_count": 2,
+    "word_count": 1501,
+    "url": "digest_2026-12-24.html"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-26",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,12 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-26",
+      "headline": "Michael West Media: \"The submarines aren't coming\"",
+      "url": "https://michaelwest.com.au/the-submarines-arent-coming-aukus-goes-from-bad-to-worse/",
+      "section": "aukus_watch"
+    },
     {
       "date": "2026-12-23",
       "headline": "Incoming US sea power chair says AUKUS submarine targets will be met",
@@ -462,12 +468,6 @@
       "headline": "Greens set defence red lines: no arms for Ukraine, curtail the US alliance",
       "url": "https://www.smh.com.au/politics/federal/the-greens-defence-red-lines-no-weapons-for-ukraine-curtail-the-us-alliance-20261003-p6128o.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
       "section": "top_stories"
-    },
-    {
-      "date": "2026-10-02",
-      "headline": "CSIS publishes transcript of its AUKUS at five assessment",
-      "url": "https://www.csis.org/analysis/aukus-five-progress-challenges-and-way-forward-transcript",
-      "section": "aukus_watch"
     }
   ]
 }

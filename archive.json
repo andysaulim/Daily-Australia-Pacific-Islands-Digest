@@ -1095,11 +1095,11 @@
   },
   {
     "date": "2026-12-28",
-    "headline_re": "Greens renew AUKUS exit call after US strikes Cuba · Darwin port dispute heads to Washington · Newspoll: Labor's female support falls to 25% · Solomon Islands-China trade hits $4.4bn · Fiji records zero nominations six days from deadline",
+    "headline_re": "Darwin port dispute heads to Washington arbitration · Newspoll: Labor support among women falls to 25 percent · Solomon Islands-China trade hits $4.4 billion · Fiji CSOs challenge referendum rules · Pacific drug highway warning for NZ",
     "top_stories_count": 3,
-    "pacific_count": 6,
-    "nz_count": 1,
-    "word_count": 1453,
+    "pacific_count": 7,
+    "nz_count": 2,
+    "word_count": 1746,
     "url": "digest_2026-12-28.html"
   }
 ]

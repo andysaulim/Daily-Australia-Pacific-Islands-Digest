@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-29",
   "pillar1": [
     {
       "milestone": "Submarine Rotational Force West at HMAS Stirling",
@@ -109,6 +109,18 @@
     }
   ],
   "recent_events": [
+    {
+      "date": "2026-12-29",
+      "headline": "ASPI editors' pick: Australia will host a US SSN force and must discuss war planning",
+      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-australia-will-soon-host-a-us-ssn-force-we-need-to-discuss-war-planning/",
+      "section": "also_today"
+    },
+    {
+      "date": "2026-12-29",
+      "headline": "Albanese opposes Havana strikes but will not condemn Washington",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "section": "top_stories"
+    },
     {
       "date": "2026-12-26",
       "headline": "Michael West Media: \"The submarines aren't coming\"",
@@ -455,18 +467,6 @@
       "date": "2026-10-06",
       "headline": "Hundreds protest against Australia's largest defence expo in Perth",
       "url": "https://www.abc.net.au/news/2026-10-06/hundreds-protest-against-land-forces-defence-expo/107223822",
-      "section": "top_stories"
-    },
-    {
-      "date": "2026-10-03",
-      "headline": "Australian defence materiel counsellor on industrial-base integration",
-      "url": "https://www.csis.org/events/partners-producers-us-australia-defense-cooperation",
-      "section": "aukus_watch"
-    },
-    {
-      "date": "2026-10-03",
-      "headline": "Greens set defence red lines: no arms for Ukraine, curtail the US alliance",
-      "url": "https://www.smh.com.au/politics/federal/the-greens-defence-red-lines-no-weapons-for-ukraine-curtail-the-us-alliance-20261003-p6128o.html?ref=rss&utm_medium=rss&utm_source=rss_politics_federal",
       "section": "top_stories"
     }
   ]

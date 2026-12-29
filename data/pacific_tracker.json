@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-29",
   "countries": {
     "Papua New Guinea": {
-      "last_event": "Devpolicy's December aid roundup: COP31 finance impasse, new Pacific treaties, PNG's pivot",
-      "last_event_date": "2026-12-15",
+      "last_event": "United States donates equipment for two PNG seismic monitoring stations",
+      "last_event_date": "2026-12-29",
       "last_activity_type": "other",
-      "url": "https://devpolicy.org/december-2026-aid-news/",
-      "event_count": 27
+      "url": "https://www.postcourier.com.pg/us-strengthens-pngs-earthquake-and-tsunami-preparedness-with-seismic-equipment-donation/",
+      "event_count": 28
     },
     "Fiji": {
       "last_event": "China Cultural Centre runs culinary workshop in Fiji to mark UNESCO heritage listing",
@@ -122,6 +122,14 @@
     }
   },
   "recent_events": [
+    {
+      "date": "2026-12-29",
+      "country": "Papua New Guinea",
+      "activity": "other",
+      "headline": "United States donates equipment for two PNG seismic monitoring stations",
+      "url": "https://www.postcourier.com.pg/us-strengthens-pngs-earthquake-and-tsunami-preparedness-with-seismic-equipment-donation/",
+      "section": "overnight_items"
+    },
     {
       "date": "2026-12-23",
       "country": "Solomon Islands",
@@ -1073,14 +1081,6 @@
       "headline": "Kiribati calls PIF closing snub 'disappointing'",
       "url": "https://www.1news.co.nz/2026/09/05/disappointing-kiribati-snubbed-at-pacific-islands-forum-closing/",
       "section": "overnight_items"
-    },
-    {
-      "date": "2026-09-05",
-      "country": "Solomon Islands",
-      "activity": "senior visit",
-      "headline": "Taiwan's foreign minister attacks China's 'wolf warrior' diplomacy at PIF",
-      "url": "https://www.taipeitimes.com/News/front/archives/2026/09/05/2003863714",
-      "section": "china_in_the_pacific"
     }
   ]
 }

@@ -1122,11 +1122,11 @@
   },
   {
     "date": "2026-12-31",
-    "headline_re": "Pentagon report flags nuclear risk to Guam · Woolworths cyberattacks cost $647 million · Fiji avoids US trafficking downgrade · 851,650 referendum ballots printing in Suva · 2006 cabinet papers released",
-    "top_stories_count": 4,
-    "pacific_count": 9,
+    "headline_re": "Pentagon report flags Guam nuclear risk · Woolworths $647m cyberattack hit · Fiji prints 851,650 referendum ballots · Cabinet papers reveal Howard's Timor-Leste and Iraq plans · NZDF officer honoured for PNG task force work",
+    "top_stories_count": 3,
+    "pacific_count": 8,
     "nz_count": 2,
-    "word_count": 2114,
+    "word_count": 2101,
     "url": "digest_2026-12-31.html"
   }
 ]

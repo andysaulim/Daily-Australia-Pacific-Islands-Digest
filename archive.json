@@ -1122,11 +1122,11 @@
   },
   {
     "date": "2026-12-31",
-    "headline_re": "Pentagon report flags Guam nuclear risk · Woolworths $647m cyberattack hit · Fiji prints 851,650 referendum ballots · Cabinet papers reveal Howard's Timor-Leste and Iraq plans · NZDF officer honoured for PNG task force work",
+    "headline_re": "2006 cabinet papers: Canberra lobbied UN for Timor-Leste command · Pentagon report flags Guam nuclear risk · Fiji prints 851,650 referendum ballots · Woolworths books $647m cyber hit · Trump post casts Taiwan as China's",
     "top_stories_count": 3,
-    "pacific_count": 8,
-    "nz_count": 2,
-    "word_count": 2101,
+    "pacific_count": 7,
+    "nz_count": 1,
+    "word_count": 2063,
     "url": "digest_2026-12-31.html"
   }
 ]

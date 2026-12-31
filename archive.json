@@ -1122,11 +1122,11 @@
   },
   {
     "date": "2026-12-31",
-    "headline_re": "2006 cabinet papers: Canberra lobbied UN for Timor-Leste command · Pentagon report flags Guam nuclear risk · Fiji prints 851,650 referendum ballots · Woolworths books $647m cyber hit · Trump post casts Taiwan as China's",
+    "headline_re": "Cabinet papers: Canberra sought to lead 2006 Timor-Leste force · Fiji prints 851,650 referendum ballots · Pentagon report flags nuclear risk to Guam · Woolworths books $647m cyber hit · Trump post implies Taiwan is part of China",
     "top_stories_count": 3,
-    "pacific_count": 7,
-    "nz_count": 1,
-    "word_count": 2063,
+    "pacific_count": 9,
+    "nz_count": 2,
+    "word_count": 2126,
     "url": "digest_2026-12-31.html"
   }
 ]

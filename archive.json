@@ -1131,11 +1131,11 @@
   },
   {
     "date": "2027-01-01",
-    "headline_re": "Fiji sets February 3 election and referendum · NYT flags Australian recession risk · Taylor rebukes Minchin over 9/11 · Cook Islands opens $70m climate fund · EU trade deal ratification due this month",
-    "top_stories_count": 4,
-    "pacific_count": 7,
+    "headline_re": "Fiji votes February 3 on government and constitution · Taylor disowns Minchin 9/11 doubts · NYT flags Australian recession risk · EU trade deal ratification due this month · Snowy 2.0 blowout hits $25b",
+    "top_stories_count": 3,
+    "pacific_count": 5,
     "nz_count": 0,
-    "word_count": 1698,
+    "word_count": 1649,
     "url": "digest_2027-01-01.html"
   }
 ]

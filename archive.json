@@ -1137,5 +1137,14 @@
     "nz_count": 0,
     "word_count": 1763,
     "url": "digest_2027-01-01.html"
+  },
+  {
+    "date": "2027-01-02",
+    "headline_re": "Albanese brands Iran strikes 'deeply concerning' · NZ tells citizens to avoid Middle East · Pacific drug seizures hit 17 tonnes · Fiji locks down referendum ballots · Hanson opens 2027 with AI biopic",
+    "top_stories_count": 3,
+    "pacific_count": 9,
+    "nz_count": 3,
+    "word_count": 1843,
+    "url": "digest_2027-01-02.html"
   }
 ]
